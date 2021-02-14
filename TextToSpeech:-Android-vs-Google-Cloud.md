@@ -125,3 +125,18 @@ for (Voice voice : availableVoices) {
 * https://stackoverflow.com/questions/30828560/android-texttospeech-switching-between-male-and-female-voices
 * https://stackoverflow.com/questions/45831947/custom-voice-for-texttospeech-android
 * https://stackoverflow.com/questions/53700376/install-tts-voice-data-in-real-time-android
+
+## Google Cloud
+
+What if we use the Google Cloud synthesizers to pre-record an audio file with the text we want for playback? I believe this could improve the speed/performance of the app.
+
+### Resources for Google Cloud
+
+* [Available voices](https://cloud.google.com/text-to-speech/docs/voices)
+* [Pricing](https://cloud.google.com/text-to-speech/pricing)
+* [Installation of Google Cloud SDK](https://cloud.google.com/sdk/docs/install)
+* [Usage of Google Cloud synthesizer on command line](https://cloud.google.com/text-to-speech/docs/quickstart-protocol)
+
+### Sample code using Android Studio's built-in [`MediaPlayer`](https://developer.android.com/reference/android/media/MediaPlayer)
+
+* https://stackoverflow.com/questions/5466882/play-mp3-file-from-raw-resource-on-click-of-a-textview
