@@ -153,10 +153,7 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 > Minions of Mordred. Close your eyes. Minions of Mordred. Keep your eyes closed, and extend your thumb, so that Merlin will know of you. Merlin. Open your eyes, and see the agents of Evil.
 
 `introsegment1withmordred.mp3`:
-> Minions of Mordred. Close your eyes. All players should have their eyes closed and hands in a fist in front of them. Minions of Mordred. Except Mordred himself. Extend your thumb, so that Merlin will know of you. Merlin. Open your eyes, and see the agents of Evil.
-
-`introsegment1withmordredexpert.mp3`:
-> Minions of Mordred. Close your eyes. Minions of Mordred. Except Mordred himself. Extend your thumb, so that Merlin will know of you. Merlin. Open your eyes, and see the agents of Evil.
+> Minions of Mordred. Close your eyes. Minions of Mordred. Except Mordred himself. Keep your eyes closed, and extend your thumb, so that Merlin will know of you. Merlin. Open your eyes, and see the agents of Evil.
 
 `introsegment2nopercival.mp3`:
 > Minions of Mordred. Put your thumbs down, and re-form your hand into a fist. Merlin. Close your eyes. All players should have their eyes closed and hands in a fist in front of them. Everyone, wake up.
