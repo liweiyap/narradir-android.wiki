@@ -144,28 +144,28 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 ### Final texts used (note the punctuation, which we manipulate to create distinct pauses):
 
 `introsegment0nooberon.mp3`:
-> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Open your eyes, and look around, so that you know all agents of Evil.
+> Everyone. Close your eyes, and extend your hand into a fist in front of you. Agents of Evil. Wake up, and look for other agents of Evil.
 
 `introsegment0withoberon.mp3`:
-> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Except Oberon. Open your eyes, and look around, so that you know all agents of Evil.
+> Everyone. Close your eyes, and extend your hand into a fist in front of you. Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.
 
 `introsegment1nomordred.mp3`:
-> Minions of Mordred. Close your eyes. Minions of Mordred. Keep your eyes closed, and extend your thumb, so that Merlin will know of you. Merlin. Open your eyes, and see the agents of Evil.
+> Agents of Evil. Close your eyes. Merlin. Wake up. Agents of Evil. Stick out your thumb, so that Merlin can see who you are.
 
 `introsegment1withmordred.mp3`:
-> Minions of Mordred. Close your eyes. Minions of Mordred. Except Mordred himself. Keep your eyes closed, and extend your thumb, so that Merlin will know of you. Merlin. Open your eyes, and see the agents of Evil.
+> Agents of Evil. Close your eyes. Merlin. Wake up. Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are.
 
 `introsegment2nopercival.mp3`:
-> Minions of Mordred. Put your thumbs down, and re-form your hand into a fist. Merlin. Close your eyes. Everyone. Wake up.
+> Agents of Evil. Put your thumbs away. Merlin. Close your eyes. Everyone. Wake up.
 
 `introsegment2withpercivalnomorgana.mp3`:
-> Minions of Mordred. Put your thumbs down, and re-form your hand into a fist. Merlin. Close your eyes. Merlin. Keep your eyes closed, and extend your thumb, so that Percival will know of you. Percival. Open your eyes, and see Merlin.
+> Agents of Evil. Put your thumbs away. Merlin. Close your eyes. Percival. Wake up. Merlin. Stick out your thumb, so that Percival can see who you are.
 
 `introsegment2withpercivalwithmorgana.mp3`
-> Minions of Mordred. Put your thumbs down, and re-form your hand into a fist. Merlin. Close your eyes. Merlin and Morgana. Keep your eyes closed, and extend your thumb, so that Percival will know of you. Percival. Open your eyes, and see Merlin and Morgana.
+> Agents of Evil. Put your thumbs away. Merlin. Close your eyes. Percival. Wake up. Merlin and Morgana. Stick out your thumb, so that Percival can see who you are.
 
 `introsegment3withpercivalnomorgana.mp3`
-> Merlin. Put your thumb down, and re-form your hand into a fist. Percival. Close your eyes. Everyone. Wake up.
+> Merlin. Put your thumb away. Percival. Close your eyes. Everyone. Wake up.
 
 `introsegment3withpercivalwithmorgana.mp3`
-> Merlin and Morgana. Put your thumbs down, and re-form your hand into a fist. Percival. Close your eyes. Everyone. Wake up.
+> Merlin and Morgana. Put your thumbs away. Percival. Close your eyes. Everyone. Wake up.
