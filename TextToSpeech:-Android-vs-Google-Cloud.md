@@ -141,6 +141,10 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 * https://stackoverflow.com/questions/5466882/play-mp3-file-from-raw-resource-on-click-of-a-textview
 
+### Inserting pauses
+
+* Use [Speech Synthesis Markup Language (SSML)](https://cloud.google.com/text-to-speech/docs/ssml).
+
 ### Final texts used (note the punctuation, which we manipulate to create distinct pauses):
 
 `introsegment0nooberon.mp3`:
