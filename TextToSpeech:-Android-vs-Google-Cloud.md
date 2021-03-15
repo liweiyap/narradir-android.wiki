@@ -163,3 +163,9 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 `introsegment2withpercivalwithmorgana.mp3`
 > Minions of Mordred. Put your thumbs down, and re-form your hand into a fist. Merlin. Close your eyes. Merlin and Morgana. Keep your eyes closed, and extend your thumb, so that Percival will know of you. Percival. Open your eyes, and see Merlin and Morgana.
+
+`introsegment3withpercivalnomorgana.mp3`
+> Merlin. Put your thumb down, and re-form your hand into a fist. Percival. Close your eyes. Everyone. Wake up.
+
+`introsegment3withpercivalwithmorgana.mp3`
+> Merlin and Morgana. Put your thumbs down, and re-form your hand into a fist. Percival. Close your eyes. Everyone. Wake up.
