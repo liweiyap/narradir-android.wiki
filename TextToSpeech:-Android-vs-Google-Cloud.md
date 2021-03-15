@@ -144,10 +144,10 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 ### Final texts used (note the punctuation, which we manipulate to create distinct pauses):
 
 `introsegment0nooberon.mp3`:
-> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Open your eyes and look around so that you know all agents of Evil.
+> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Open your eyes, and look around, so that you know all agents of Evil.
 
 `introsegment0withoberon.mp3`:
-> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Not Oberon. Open your eyes and look around so that you know all agents of Evil.
+> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Except Oberon. Open your eyes, and look around, so that you know all agents of Evil.
 
 `introsegment1nomordred.mp3`:
 > Minions of Mordred. Close your eyes. All players should have their eyes closed and hands in a fist in front of them. Minions of Mordred. Extend your thumb, so that Merlin will know of you. Merlin. Open your eyes, and see the agents of Evil.
