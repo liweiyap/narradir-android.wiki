@@ -140,3 +140,8 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 ### Sample code using Android Studio's built-in [`MediaPlayer`](https://developer.android.com/reference/android/media/MediaPlayer)
 
 * https://stackoverflow.com/questions/5466882/play-mp3-file-from-raw-resource-on-click-of-a-textview
+
+### Final texts used (note the punctuation, which we manipulate to create distinct pauses):
+
+`introsegment0nooberon.mp3`:
+> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Open your eyes and look around so that you know all agents of Evil.
