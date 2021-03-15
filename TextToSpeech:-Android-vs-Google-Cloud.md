@@ -160,3 +160,6 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 `introsegment2nopercival.mp3`:
 > Minions of Mordred. Put your thumbs down, and re-form your hand into a fist. Merlin. Close your eyes. All players should have their eyes closed and hands in a fist in front of them. Everyone, wake up.
+
+`introsegment2nopercivalexpert.mp3`:
+> Minions of Mordred. Put your thumbs down, and re-form your hand into a fist. Merlin. Close your eyes. Everyone, wake up.
