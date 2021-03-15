@@ -145,3 +145,6 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 `introsegment0nooberon.mp3`:
 > Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Open your eyes and look around so that you know all agents of Evil.
+
+`introsegment0withoberon.mp3`:
+> Everyone. Close your eyes, and extend your hand into a fist in front of you. Minions of Mordred. Not Oberon. Open your eyes and look around so that you know all agents of Evil.
