@@ -147,7 +147,7 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 ### Final texts used
 
-* Note the punctuation, which we manipulate to create distinct pauses. We use SSML wherever our ability to manipulate the punctuation is limited.
+* Note the punctuation, which we manipulate to create distinct pauses. We use SSML wherever our ability to create artificial pauses by manipulating punctuation is limited.
 
 | Title of audio file                        | Text                                                                         | Image  |
 | ------------------------------------------ | ---------------------------------------------------------------------------- | ------ |
