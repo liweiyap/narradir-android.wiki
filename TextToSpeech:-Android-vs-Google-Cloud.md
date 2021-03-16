@@ -143,33 +143,25 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 ### Inserting pauses
 
-* Use [Speech Synthesis Markup Language (SSML)](https://cloud.google.com/text-to-speech/docs/ssml).
+* Use [Speech Synthesis Markup Language (SSML)](https://cloud.google.com/text-to-speech/docs/ssml). The library needs to be installed though, so we can't use Bash any more. Instead, we have to use Python, Java, or Node.js.
 
 ### Final texts used (note the punctuation, which we manipulate to create distinct pauses):
 
-`introsegment0nooberon.mp3`:
-> Everyone. Close your eyes, and extend your hand into a fist in front of you. Agents of Evil. Wake up, and look for other agents of Evil.
+| Title of audio file                        | Text                                                                         | Image  |
+| ------------------------------------------ | ---------------------------------------------------------------------------- | ------ |
+| `introsegment0.mp3`                        | Everyone. Close your eyes, and extend your hand into a fist in front of you. | Nil    |
+| `introsegment1nooberon.mp3`                | Agents of Evil. Wake up, and look for other agents of Evil.                  | Evil   |
+| `introsegment1withoberon.mp3`              | Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.   | Evil   |
+| `introsegment2.mp3`                        | Agents of Evil. Close your eyes.                                             | Evil   |
+| `introsegment3nomordred.mp3`               | Merlin. Wake up. Agents of Evil. Stick out your thumb, so that Merlin can see who you are. | Merlin |
+| `introsegment3withmordred.mp3`             | Merlin. Wake up. Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are. | Merlin |
+| `introsegment4.mp3`                        | Agents of Evil. Put your thumbs away. Merlin. Close your eyes.               | Merlin |
+| `introsegment5nopercival.mp3`              | Everyone. Wake up.                                                           | Nil    |
+| `introsegment5withpercivalnomorgana.mp3`   | Percival. Wake up. Merlin. Stick out your thumb, so that Percival can see who you are. | Percival |
+| `introsegment5withpercivalwithmorgana.mp3` | Percival. Wake up. Merlin and Morgana. Stick out your thumb, so that Percival can see who you are. | Percival |
+| `introsegment6withpercivalnomorgana.mp3`   | Merlin. Put your thumb away. Percival. Close your eyes.                      | Percival |
+| `introsegment6withpercivalwithmorgana.mp3` | Merlin and Morgana. Put your thumbs away. Percival. Close your eyes.         | Percival |
+| `introsegment7.mp3`                        | Everyone. Wake up.                                                           | Nil    |
 
-`introsegment0withoberon.mp3`:
-> Everyone. Close your eyes, and extend your hand into a fist in front of you. Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.
-
-`introsegment1nomordred.mp3`:
-> Agents of Evil. Close your eyes. Merlin. Wake up. Agents of Evil. Stick out your thumb, so that Merlin can see who you are.
-
-`introsegment1withmordred.mp3`:
-> Agents of Evil. Close your eyes. Merlin. Wake up. Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are.
-
-`introsegment2nopercival.mp3`:
-> Agents of Evil. Put your thumbs away. Merlin. Close your eyes. Everyone. Wake up.
-
-`introsegment2withpercivalnomorgana.mp3`:
-> Agents of Evil. Put your thumbs away. Merlin. Close your eyes. Percival. Wake up. Merlin. Stick out your thumb, so that Percival can see who you are.
-
-`introsegment2withpercivalwithmorgana.mp3`
-> Agents of Evil. Put your thumbs away. Merlin. Close your eyes. Percival. Wake up. Merlin and Morgana. Stick out your thumb, so that Percival can see who you are.
-
-`introsegment3withpercivalnomorgana.mp3`
-> Merlin. Put your thumb away. Percival. Close your eyes. Everyone. Wake up.
-
-`introsegment3withpercivalwithmorgana.mp3`
-> Merlin and Morgana. Put your thumbs away. Percival. Close your eyes. Everyone. Wake up.
+* Change image at start of segment with odd-numbered index (0-indexing).
+* Pause narration at end of segment with odd-numbered index (0-indexing).
