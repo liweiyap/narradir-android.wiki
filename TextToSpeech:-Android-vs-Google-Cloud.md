@@ -143,9 +143,11 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 ### Inserting pauses
 
-* Use [Speech Synthesis Markup Language (SSML)](https://cloud.google.com/text-to-speech/docs/ssml).
+* Use [Speech Synthesis Markup Language (SSML)](https://cloud.google.com/text-to-speech/docs/ssml). [Note that SSML tags are also included in the character count.](https://cloud.google.com/text-to-speech/pricing)
 
-### Final texts used (note the punctuation, which we manipulate to create distinct pauses):
+### Final texts used
+
+* Note the punctuation, which we manipulate to create distinct pauses. We use SSML wherever our ability to manipulate the punctuation is limited.
 
 | Title of audio file                        | Text                                                                         | Image  |
 | ------------------------------------------ | ---------------------------------------------------------------------------- | ------ |
