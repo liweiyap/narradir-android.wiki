@@ -143,7 +143,7 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 ### Inserting pauses
 
-* Use [Speech Synthesis Markup Language (SSML)](https://cloud.google.com/text-to-speech/docs/ssml). The library needs to be installed though, so we can't use Bash any more. Instead, we have to use Python, Java, or Node.js.
+* Use [Speech Synthesis Markup Language (SSML)](https://cloud.google.com/text-to-speech/docs/ssml).
 
 ### Final texts used (note the punctuation, which we manipulate to create distinct pauses):
 
@@ -153,7 +153,7 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 | `introsegment1nooberon.mp3`                | Agents of Evil. Wake up, and look for other agents of Evil.                  | Evil   |
 | `introsegment1withoberon.mp3`              | Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.   | Evil   |
 | `introsegment2.mp3`                        | Agents of Evil. Close your eyes.                                             | Evil   |
-| `introsegment3nomordred.mp3`               | Merlin. Wake up. Agents of Evil. Stick out your thumb, so that Merlin can see who you are. | Merlin |
+| `introsegment3nomordred.mp3`               | Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Stick out your thumb, so that Merlin can see who you are. | Merlin |
 | `introsegment3withmordred.mp3`             | Merlin. Wake up. Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are. | Merlin |
 | `introsegment4.mp3`                        | Agents of Evil. Put your thumbs away. Merlin. Close your eyes.               | Merlin |
 | `introsegment5nopercival.mp3`              | Everyone. Wake up.                                                           | Nil    |
