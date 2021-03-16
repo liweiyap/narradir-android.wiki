@@ -153,8 +153,8 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 | `introsegment1nooberon.mp3`                | `Agents of Evil. Wake up, and look for other agents of Evil.`                  | Evil   |
 | `introsegment1withoberon.mp3`              | `Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.`   | Evil   |
 | `introsegment2.mp3`                        | `Agents of Evil. Close your eyes.`                                             | Evil   |
-| `introsegment3nomordred.mp3`               | `Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
-| `introsegment3withmordred.mp3`             | `Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
+| `introsegment3nomordred.mp3`               | `Merlin. <break time=\"0.2s\"/>Wake up. <break time=\"0.6s\"/>Agents of Evil. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
+| `introsegment3withmordred.mp3`             | `Merlin. <break time=\"0.2s\"/>Wake up. <break time=\"0.6s\"/>Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
 | `introsegment4.mp3`                        | `Agents of Evil. <break time=\"0.2s\"/>Put your thumbs away. <break time=\"0.6s\"/>Merlin. Close your eyes.`               | Merlin |
 | `introsegment5nopercival.mp3`              | `Everyone. Wake up.`                                                           | Nil    |
 | `introsegment5withpercivalnomorgana.mp3`   | `Percival. <break time=\"0.2s\"/>Wake up. <break time=\"0.6s\"/>Merlin. Stick out your thumb, so that Percival can see who you are.` | Percival |
