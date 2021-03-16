@@ -149,19 +149,19 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 | Title of audio file                        | Text                                                                         | Image  |
 | ------------------------------------------ | ---------------------------------------------------------------------------- | ------ |
-| `introsegment0.mp3`                        | Everyone. Close your eyes, and extend your hand into a fist in front of you. | Nil    |
-| `introsegment1nooberon.mp3`                | Agents of Evil. Wake up, and look for other agents of Evil.                  | Evil   |
-| `introsegment1withoberon.mp3`              | Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.   | Evil   |
-| `introsegment2.mp3`                        | Agents of Evil. Close your eyes.                                             | Evil   |
-| `introsegment3nomordred.mp3`               | Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Stick out your thumb, so that Merlin can see who you are. | Merlin |
-| `introsegment3withmordred.mp3`             | Merlin. Wake up. <break time=\"1s\"/>Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are. | Merlin |
-| `introsegment4.mp3`                        | Agents of Evil. Put your thumbs away. <break time=\"1s\"/>Merlin. Close your eyes.               | Merlin |
-| `introsegment5nopercival.mp3`              | Everyone. Wake up.                                                           | Nil    |
-| `introsegment5withpercivalnomorgana.mp3`   | Percival. Wake up. <break time=\"1s\"/>Merlin. Stick out your thumb, so that Percival can see who you are. | Percival |
-| `introsegment5withpercivalwithmorgana.mp3` | Percival. Wake up. <break time=\"1s\"/>Merlin and Morgana. Stick out your thumb, so that Percival can see who you are. | Percival |
-| `introsegment6withpercivalnomorgana.mp3`   | Merlin. Put your thumb away. <break time=\"1s\"/>Percival. Close your eyes.                      | Percival |
-| `introsegment6withpercivalwithmorgana.mp3` | Merlin and Morgana. Put your thumbs away. <break time=\"1s\"/>Percival. Close your eyes.         | Percival |
-| `introsegment7.mp3`                        | Everyone. Wake up.                                                           | Nil    |
+| `introsegment0.mp3`                        | `Everyone. Close your eyes, and extend your hand into a fist in front of you.` | Nil    |
+| `introsegment1nooberon.mp3`                | `Agents of Evil. Wake up, and look for other agents of Evil.`                  | Evil   |
+| `introsegment1withoberon.mp3`              | `Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.`   | Evil   |
+| `introsegment2.mp3`                        | `Agents of Evil. Close your eyes.`                                             | Evil   |
+| `introsegment3nomordred.mp3`               | `Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
+| `introsegment3withmordred.mp3`             | `Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
+| `introsegment4.mp3`                        | `Agents of Evil. Put your thumbs away. <break time=\"0.6s\"/>Merlin. Close your eyes.`               | Merlin |
+| `introsegment5nopercival.mp3`              | `Everyone. Wake up.`                                                           | Nil    |
+| `introsegment5withpercivalnomorgana.mp3`   | `Percival. Wake up. <break time=\"0.6s\"/>Merlin. Stick out your thumb, so that Percival can see who you are.` | Percival |
+| `introsegment5withpercivalwithmorgana.mp3` | `Percival. Wake up. <break time=\"0.6s\"/>Merlin and Morgana. Stick out your thumb, so that Percival can see who you are.` | Percival |
+| `introsegment6withpercivalnomorgana.mp3`   | `Merlin. Put your thumb away. <break time=\"0.6s\"/>Percival. Close your eyes.`                      | Percival |
+| `introsegment6withpercivalwithmorgana.mp3` | `Merlin and Morgana. Put your thumbs away. <break time=\"0.6s\"/>Percival. Close your eyes.`         | Percival |
+| `introsegment7.mp3`                        | `Everyone. Wake up.`                                                           | Nil    |
 
 * Change image at start of segment with odd-numbered index (0-indexing).
 * Pause narration at end of segment with odd-numbered index (0-indexing) by user-defined duration (cannot go below 1000 ms).
