@@ -155,7 +155,7 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 | `introsegment2.mp3`                        | `Agents of Evil. Close your eyes.`                                             | Evil   |
 | `introsegment3nomordred.mp3`               | `Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
 | `introsegment3withmordred.mp3`             | `Merlin. Wake up. <break time=\"0.6s\"/>Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
-| `introsegment4.mp3`                        | `Agents of Evil. Put your thumbs away. <break time=\"0.6s\"/>Merlin. Close your eyes.`               | Merlin |
+| `introsegment4.mp3`                        | `Agents of Evil. <break time=\"0.2s\"/>Put your thumbs away. <break time=\"0.6s\"/>Merlin. Close your eyes.`               | Merlin |
 | `introsegment5nopercival.mp3`              | `Everyone. Wake up.`                                                           | Nil    |
 | `introsegment5withpercivalnomorgana.mp3`   | `Percival. Wake up. <break time=\"0.6s\"/>Merlin. Stick out your thumb, so that Percival can see who you are.` | Percival |
 | `introsegment5withpercivalwithmorgana.mp3` | `Percival. Wake up. <break time=\"0.6s\"/>Merlin and Morgana. Stick out your thumb, so that Percival can see who you are.` | Percival |
