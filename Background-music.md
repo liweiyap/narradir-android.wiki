@@ -78,11 +78,21 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 ### Pop
 
+* YouTube: search for `Easy Lemon 30 Second` (genre: Pop; mood: Bright; Artist: Kevin MacLeod; Duration: 0:31; **Attribution Req'd**)
 * YouTube: search for `Atlantean Twilight` (genre: Pop; mood: Calm; Artist: Kevin MacLeod; Duration: 2:51; **Attribution Req'd**)
 
 ### Dramatic
 
+* YouTube: search for `Mechanolith` (genre: Cinematic; mood: Dramatic; Artist: Kevin MacLeod; Duration: 0:55; **Attribution Req'd**)
+* YouTube: search for `TV Drama Version 1` (genre: Rock; mood: Dramatic; Artist: Audionautix; Duration: 0:55; **Attribution Req'd**)
 * YouTube: search for `Away` (genre: Ambient; mood: Dark; Artist: Patrick Patrikios; Duration: 2:34)
+
+### Fantasy
+
+* YouTube: search for `Yonder Hill and Dale` (genre: Cinematic; mood: Dramatic; Artist: Aaron Kenny; Duration: 1:51)
+* YouTube: search for `Saving the World` (genre: Cinematic; mood: Inspirational; Artist: Aaron Kenny; Duration: 1:57)
+* YouTube: search for `When Gods Pontificate` (genre: Cinematic; mood: Dark; Artist: Dan Bodan; Duration: 2:12)
+* YouTube: search for `Échappé` (genre: Cinematic; mood: Dramatic; Artist: Dan Bodan; Duration: 2:40)
 
 ## Usage in code
 
