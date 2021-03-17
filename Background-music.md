@@ -102,6 +102,9 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 * YouTube: search for `Shine Your Little Light` (genre: Jazz and Blues; mood: Bright; Artist: Mini Vandals; Duration: 1:40)
 
+### Tense
+
+* YouTube: search for `A Singular Perversion - Darkness` (genre: Ambient; mood: Dark; Artist: Kevin MacLeod; Duration: 0:56; **Attribution Req'd**)
 
 ## Usage in code
 
