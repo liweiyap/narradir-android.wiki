@@ -106,6 +106,10 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 * YouTube: search for `A Singular Perversion - Darkness` (genre: Ambient; mood: Dark; Artist: Kevin MacLeod; Duration: 0:56; **Attribution Req'd**)
 
+### Southern Rock
+
+* YouTube: search for `Willy's Sunny Side` (genre: Country and Folk; mood: Inspirational; Artist: The Whole Other; Duration: 2:15)
+
 ## Usage in code
 
 ### Notes from StackOverflow
