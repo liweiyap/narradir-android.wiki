@@ -68,6 +68,10 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 * YouTube: search for `Vacation Song`
 
+### Disco
+
+* YouTube: search for `Outlaw's Farewell (part II)`
+
 ## Usage in code
 
 ### Notes from StackOverflow
