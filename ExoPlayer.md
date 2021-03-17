@@ -8,4 +8,14 @@ Thus, we could experiment with ExoPlayer and see if it helps solve this issue.
 
 ## General advantages of ExoPlayer
 
- 
+From [Google I/O 2017](https://www.youtube.com/watch?v=jAZn-J1I8Eg):
+
+<p align="center">
+  <img src="https://github.com/liweiyap/narradir-android/blob/main/assets-github/exoplayer-advantage1.png" width="600" />
+  <br>
+  <img src="https://github.com/liweiyap/narradir-android/blob/main/assets-github/exoplayer-advantage2.png" width="600" />
+</p>
+
+Notes on using ExoPlayer
+
+* https://stackoverflow.com/questions/59439625/how-to-implement-exoplayer-2-11-1-in-android
