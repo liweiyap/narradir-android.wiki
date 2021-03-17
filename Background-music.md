@@ -80,6 +80,10 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 * YouTube: search for `Atlantean Twilight` (genre: Pop; mood: Calm; Artist: Kevin MacLeod; Duration: 2:51; **Attribution Req'd**)
 
+### Dramatic
+
+* YouTube: search for `Away` (genre: Ambient; mood: Dark; Artist: Patrick Patrikios; Duration: 2:34)
+
 ## Usage in code
 
 ### Notes from StackOverflow
