@@ -96,7 +96,12 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 ### Horror
 
-* YouTube: search for `Classic Horror 1 - Dark World`  (genre: Cinematic; mood: Dark; Artist: Kevin MacLeod; Duration: 1:30)
+* YouTube: search for `Classic Horror 1 - Dark World` (genre: Cinematic; mood: Dark; Artist: Kevin MacLeod; Duration: 1:30; **Attribution Req'd**)
+
+### Spaghetti
+
+* YouTube: search for `Shine Your Little Light` (genre: Jazz and Blues; mood: Bright; Artist: Mini Vandals; Duration: 1:40)
+
 
 ## Usage in code
 
