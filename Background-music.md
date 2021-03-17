@@ -66,15 +66,19 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 ### Upbeat
 
-* YouTube: search for `Vacation Song`
+* YouTube: search for `Vacation Song` (genre: Country and Folk; mood: Happy; Artist: Reed Mathis; Duration: 2:36)
 
 ### Disco
 
-* YouTube: search for `Outlaw's Farewell (part II)`
+* YouTube: search for `Outlaw's Farewell (part II)` (genre: Country and Folk; mood: Calm; Artist: Reed Mathis; Duration: 2:37)
 
 ### Rock
 
-* YouTube: search for `Valley of Spies`
+* YouTube: search for `Valley of Spies` (genre: Rock; mood: Dark; Artist: The Whole Other; Duration: 3:43)
+
+### Pop
+
+* YouTube: search for `Atlantean Twilight` (genre: Pop; mood: Calm; Artist: Kevin MacLeod; Duration: 2:51; **Attribution Req'd**)
 
 ## Usage in code
 
