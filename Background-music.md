@@ -56,8 +56,13 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 ### Crickets
 
-* [AudioJungle](https://audiojungle.net/item/crickets/30924369):  US$3 for single-use licence, US$9 for multi-use licence.
+* [AudioJungle](https://audiojungle.net/item/crickets/30924369): US$3 for single-use licence, US$9 for multi-use licence.
 * [SoundBible](https://soundbible.com/2083-Crickets-Chirping-At-Night.html)
+
+### Card flips
+
+* YouTube: search for `Card Dealing`
+* [AudioJungle](https://audiojungle.net/item/cards-flips/30291848): US$1 for single-use licence, US$4 for multi-use licence.
 
 ## Usage in code
 
