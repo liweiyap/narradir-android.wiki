@@ -72,6 +72,10 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 * YouTube: search for `Outlaw's Farewell (part II)`
 
+### Rock
+
+* YouTube: search for `Valley of Spies`
+
 ## Usage in code
 
 ### Notes from StackOverflow
@@ -79,4 +83,3 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 * https://stackoverflow.com/questions/26379441/playing-multiple-songs-with-mediaplayer-at-the-same-time-only-one-is-really-pla
 * https://stackoverflow.com/questions/11025515/play-two-mp3-song-at-the-same-time
 * https://stackoverflow.com/questions/5215459/android-mediaplayer-setvolume-function
-
