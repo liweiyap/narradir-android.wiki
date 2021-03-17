@@ -54,6 +54,11 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 * [SoundBible - many wolves](https://soundbible.com/278-Many-Wolves-Howling.html)
 * [SoundBible - several wolves](https://soundbible.com/277-Medium-Pack-Of-Wolves-Howling.html)
 
+### Crickets
+
+* [AudioJungle](https://audiojungle.net/item/crickets/30924369):  US$3 for single-use licence, US$9 for multi-use licence.
+* [SoundBible](https://soundbible.com/2083-Crickets-Chirping-At-Night.html)
+
 ## Usage in code
 
 ### Notes from StackOverflow
