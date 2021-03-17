@@ -94,6 +94,10 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 * YouTube: search for `When Gods Pontificate` (genre: Cinematic; mood: Dark; Artist: Dan Bodan; Duration: 2:12)
 * YouTube: search for `Échappé` (genre: Cinematic; mood: Dramatic; Artist: Dan Bodan; Duration: 2:40)
 
+### Horror
+
+* YouTube: search for `Classic Horror 1 - Dark World`  (genre: Cinematic; mood: Dark; Artist: Kevin MacLeod; Duration: 1:30)
+
 ## Usage in code
 
 ### Notes from StackOverflow
