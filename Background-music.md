@@ -1,0 +1,64 @@
+# Royalty-free background music
+
+## Sources
+
+### YouTube Audio Library
+
+To access, go to YouTube, and on the left hand side, click on `Your videos`.
+
+The Terms of Service state:
+> You're free to use this audio track in any of your videos, including videos that you monetise. No attribution is required.
+> YouTube may credit the artist and link the Audio Library from your video.
+> You may not make available, distribute or perform the music files from this library separately from videos and other content into which you have incorporated these music files (e.g. standalone distribution of these files is not permitted).
+
+Furthermore, the [Terms and Conditions](https://www.youtube.com/channel/UCBjfXxHdjTdSOZ3fGqt_i-w/about) state:
+> Music from this library is intended solely for use by you in videos and other content that you create.
+
+### AudioJungle by Envato
+
+#### [Licences](https://audiojungle.net/licenses/sound_effects?license=audio_sfx_media_single)
+
+* [SFX (Single-Use) Licence](https://audiojungle.net/licenses/terms/audio_sfx_media_single)
+* [SFX (Multi-Use) Licence](https://audiojungle.net/licenses/terms/audio_sfx_media_multi)
+
+Both types of licences state:
+> You can’t re-distribute the Item as a sound effect, as stock, in a tool or template, or with source files. You can’t do this with an Item either on its own or bundled with other items, even if you modify the Item. You also can’t re-distribute the Item as-is or with superficial modifications.
+
+### [MikS Music](https://www.miksmusic.com/about/)
+
+Just FYI. This source has more to do with music than with sound effects (although there are sound effects indeed). However, I can't seem to find any war-themed music in the mould of _Two Steps From Hell_. It's also a little expensive.
+
+The [licensing agreement](https://www.miksmusic.com/royalty-free-music-license/) states:
+> The license expressly forbids resale, re-licensing, or other distribution of my music, either as is, or any modification thereof.
+
+### [EpidemicSound](https://www.epidemicsound.com/)
+
+This source came up in my original search on Google, but unfortunately seems to be quite limited.
+
+### [SoundBible](https://soundbible.com/about.php)
+
+All free!! (The section on open-source considerations does not apply.)
+
+## Open-Source considerations
+
+The fact that distribution of royalty-free music/sound effects is largely illegal/forbidden is problematic, because this repository is open-sourced. There are two ways to get around this issue:
+
+1. Make the repository private.
+2. Put the royalty-free music/sound effects in the `.gitignore` file. This means that anybody who clones this repository will definitely **not** be able to build it without first removing all ID references to the royalty-free music/sound effects. We would have to tell people so in the README.
+
+## Audio samples that might be of interest
+
+### Wolves howling
+
+* [AudioJungle](https://audiojungle.net/item/wolf-howl-bay/27486361): US$3 for single-use licence, US$6 for multi-use licence.
+* [SoundBible - many wolves](https://soundbible.com/278-Many-Wolves-Howling.html)
+* [SoundBible - several wolves](https://soundbible.com/277-Medium-Pack-Of-Wolves-Howling.html)
+
+## Usage in code
+
+### Notes from StackOverflow
+
+* https://stackoverflow.com/questions/26379441/playing-multiple-songs-with-mediaplayer-at-the-same-time-only-one-is-really-pla
+* https://stackoverflow.com/questions/11025515/play-two-mp3-song-at-the-same-time
+* https://stackoverflow.com/questions/5215459/android-mediaplayer-setvolume-function
+
