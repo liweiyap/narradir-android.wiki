@@ -154,8 +154,8 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 | `introsegment0.mp3`                        | `Everyone. Close your eyes, and extend your hand into a fist in front of you.` | Nil    |
 | `introsegment1nooberon.mp3`                | `Agents of Evil. Wake up, and look for other agents of Evil.`                  | Evil   |
 | `introsegment1withoberon.mp3`              | `Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.`   | Evil   |
-| `introsegment3nomerlin.mp3`                | `Everyone. Wake up.`                                                           | Nil    |
 | `introsegment2.mp3`                        | `Agents of Evil. Close your eyes.`                                             | Evil   |
+| `introsegment3nomerlin.mp3`                | `Everyone. Wake up.`                                                           | Nil    |
 | `introsegment3nomordred.mp3`               | `Merlin. <break time=\"0.2s\"/>Wake up. <break time=\"0.6s\"/>Agents of Evil. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
 | `introsegment3withmordred.mp3`             | `Merlin. <break time=\"0.2s\"/>Wake up. <break time=\"0.6s\"/>Agents of Evil. Except Mordred. Stick out your thumb, so that Merlin can see who you are.` | Merlin |
 | `introsegment4.mp3`                        | `Agents of Evil. <break time=\"0.2s\"/>Put your thumbs away. <break time=\"0.6s\"/>Merlin. Close your eyes.`               | Merlin |
