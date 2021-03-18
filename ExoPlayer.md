@@ -18,5 +18,62 @@ From [Google I/O 2017](https://www.youtube.com/watch?v=jAZn-J1I8Eg):
 
 ## Notes on using ExoPlayer
 
+* [Documentation](https://exoplayer.dev/)
 * https://stackoverflow.com/questions/59439625/how-to-implement-exoplayer-2-11-1-in-android
 * https://stackoverflow.com/questions/55632550/exoplayer-not-playing-videos-from-raw-folder-in-kitkat
+* https://github.com/google/ExoPlayer/issues/6589#issuecomment-549864783
+
+## Update:
+
+I have something like this:
+```
+final Iterator<Integer> iter = introSegmentArrayList.iterator();
+ConcatenatingMediaSource introPlaylist = new ConcatenatingMediaSource();
+RawResourceDataSource rawResourceDataSource = new RawResourceDataSource(this);
+MediaSourceFactory mediaSourceFactory;
+while (iter.hasNext())
+{
+    try
+    {
+        DataSpec dataSpec = new DataSpec(RawResourceDataSource.buildRawResourceUri(iter.next()));
+        rawResourceDataSource.open(dataSpec);
+        MediaItem mediaItem = MediaItem.fromUri(rawResourceDataSource.getUri());
+        mediaSourceFactory = new DefaultMediaSourceFactory(this);
+        ProgressiveMediaSource mediaSource = (ProgressiveMediaSource) mediaSourceFactory.createMediaSource(mediaItem);
+        introPlaylist.addMediaSource(mediaSource);
+        SilenceMediaSource silence = new SilenceMediaSource(mPauseDurationInMilliSecs * 1000);
+        introPlaylist.addMediaSource(silence);
+    }
+    catch (RawResourceDataSource.RawResourceDataSourceException e)
+    {
+        e.printStackTrace();
+    }
+}
+
+try
+{
+    DataSpec dataSpec = new DataSpec(RawResourceDataSource.buildRawResourceUri(R.raw.backgroundsoftrock));
+    rawResourceDataSource.open(dataSpec);
+}
+catch (RawResourceDataSource.RawResourceDataSourceException e)
+{
+    e.printStackTrace();
+}
+MediaItem mediaItem = MediaItem.fromUri(rawResourceDataSource.getUri());
+mediaSourceFactory = new DefaultMediaSourceFactory(this);
+ProgressiveMediaSource mediaSource = (ProgressiveMediaSource) mediaSourceFactory.createMediaSource(mediaItem);
+
+MergingMediaSource mergingMediaSource = new MergingMediaSource(true, true, mediaSource, introPlaylist);
+SimpleExoPlayer exoPlayer = new SimpleExoPlayer.Builder(this).build();
+exoPlayer.addMediaSource(mergingMediaSource);
+exoPlayer.prepare();
+exoPlayer.play();
+```
+
+but I keep getting an [MergingMediaSource.IllegalMergeException](https://exoplayer.dev/doc/reference/com/google/android/exoplayer2/source/MergingMediaSource.IllegalMergeException.html).
+
+Could also try `TrackSelector`
+
+## Other alternatives
+
+Android has other in-built classes: `SoundPool`, `AudioTrack`. For comparison: see [here](https://stackoverflow.com/questions/13527134/audiotrack-soundpool-or-mediaplayer-which-should-i-use).
