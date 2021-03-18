@@ -70,7 +70,7 @@ exoPlayer.prepare();
 exoPlayer.play();
 ```
 
-but I keep getting an [MergingMediaSource.IllegalMergeException](https://exoplayer.dev/doc/reference/com/google/android/exoplayer2/source/MergingMediaSource.IllegalMergeException.html).
+but I keep getting an [MergingMediaSource.IllegalMergeException](https://exoplayer.dev/doc/reference/com/google/android/exoplayer2/source/MergingMediaSource.IllegalMergeException.html). And when, instead of creating a `MergingMediaSource`, I use two separate `ExoPlayer` instances, one for the `ConcatenatingMediaSource` and the other for the background music, I get the same problem as before.
 
 Could also try `TrackSelector`
 
