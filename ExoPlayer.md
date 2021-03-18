@@ -19,3 +19,4 @@ From [Google I/O 2017](https://www.youtube.com/watch?v=jAZn-J1I8Eg):
 ## Notes on using ExoPlayer
 
 * https://stackoverflow.com/questions/59439625/how-to-implement-exoplayer-2-11-1-in-android
+* https://stackoverflow.com/questions/55632550/exoplayer-not-playing-videos-from-raw-folder-in-kitkat
