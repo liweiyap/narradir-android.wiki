@@ -88,3 +88,9 @@ One strategy could be to play exclusively background noises rather than music al
 ## Other alternatives
 
 Android has other in-built classes: `SoundPool`, `AudioTrack`. For comparison: see [here](https://stackoverflow.com/questions/13527134/audiotrack-soundpool-or-mediaplayer-which-should-i-use).
+
+### Use Service?
+
+Sample code:
+
+* https://stackoverflow.com/questions/37045431/how-to-play-sound-over-background-music
