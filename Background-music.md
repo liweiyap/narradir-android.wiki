@@ -37,7 +37,7 @@ This source came up in my original search on Google, but unfortunately seems to 
 
 ### [SoundBible](https://soundbible.com/about.php)
 
-All free!! (The section on open-source considerations does not apply.) But I can't freakin' download any of them when I click on the Download link.
+All free!! (The section on open-source considerations does not apply.) Use mobile phone rather than laptop to download.
 
 ## Open-Source considerations
 
