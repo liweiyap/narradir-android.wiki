@@ -117,7 +117,7 @@ I'm thinking about using `ExoPlayer` in `PlayIntroductionActivity` but keeping `
 
 Advantages of `ExoPlayer`:
 
-* Allows us to create a playlist, so that `prepare()` only needs to be called once. Also allows us to disregard the use of a `Handler` by providing the `SilenceMediaSource` class. All in all, makes the code in `PlayIntroductionActivity` much cleaner.
+* Allows us to create a playlist, so that `prepare()` only needs to be called once. Also allows us to disregard the use of a `Handler` by providing the `SilenceMediaSource` class. All in all, makes the code in `PlayIntroductionActivity` much, much cleaner and much easier to read and maintain in the long run (e.g. fewer conditionals in `onResume()`).
 * Less per-device variation (won't be sure exactly how big/small this advantage actually is because we can't test on every single device, and also since we aren't streaming any data; we're just playing simple audio files). I just want to be safe and make sure that the background noises do not interfere with the introduction audio text.
 
 Advantages of `MediaPlayer`:
