@@ -104,3 +104,32 @@ More notes:
 Sample code:
 
 * https://stackoverflow.com/questions/37045431/how-to-play-sound-over-background-music
+
+## Breakthrough
+
+I finally resolved the issue by playing (looping) the background noise in a `SoundPool`. The segments of the introduction script must continue to be played via a `MediaPlayer` or an `ExoPlayer` to take advantage of `OnCompletionListener` or `onPositionDiscontinuity()` respectively. Note that this means we definitely cannot have background music, only background noises that we can loop; these background noises should be short (try to keep them <1 Mb).
+
+### Final thoughts
+
+I'm thinking about using `ExoPlayer` in `PlayIntroductionActivity` but keeping `MediaPlayer` in `CharacterSelectionActivity`.
+
+#### `PlayIntroductionActivity`
+
+Advantages of `ExoPlayer`:
+
+* Allows us to create a playlist, so that `prepare()` only needs to be called once. Also allows us to disregard the use of a `Handler` by providing the `SilenceMediaSource` class. All in all, makes the code in `PlayIntroductionActivity` much cleaner.
+* Less per-device variation (won't be sure exactly how big/small this advantage actually is because we can't test on every single device, and also since we aren't streaming any data; we're just playing simple audio files). I just want to be safe and make sure that the background noises do not interfere with the introduction audio text.
+
+Advantages of `MediaPlayer`:
+
+* Shorter initial load time, because initially only the first segment of the introduction script is prepared, and all subsequent segments will be prepared as the app proceeds down the rest of the script.
+
+#### `CharacterSelectionActivity`
+
+Advantages of `MediaPlayer`:
+
+* Requires less code than `ExoPlayer`. This is the opposite of `PlayIntroductionActivity`. It is `MediaPlayer` that simplifies `CharacterSelectionActivity` but `ExoPlayer` that simplifies `PlayIntroductionActivity`. Thus, the risk of over-engineering is higher. I think per-device variation won't be a huge problem (if it's a problem at all).
+
+Advantages of `ExoPlayer`:
+
+* Nothing other than the sake of consistency. If we are going to use `ExoPlayer` in `PlayIntroductionActivity`, then it would be nice to also use `ExoPlayer` in `CharacterSelectionActivity`.
