@@ -118,3 +118,6 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 * https://stackoverflow.com/questions/11025515/play-two-mp3-song-at-the-same-time
 * https://stackoverflow.com/questions/5215459/android-mediaplayer-setvolume-function
 * https://stackoverflow.com/questions/17917994/how-to-play-audio-continuously-while-orientation-changes-in-android
+* https://stackoverflow.com/a/23856215/12367873
+* https://medium.com/androiddevelopers/deep-dive-mediaplayer-best-practices-feb4d15a66f5
+* https://stackoverflow.com/a/20111291/12367873
