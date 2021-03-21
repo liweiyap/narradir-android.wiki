@@ -26,6 +26,7 @@ From [Google I/O 2017](https://www.youtube.com/watch?v=jAZn-J1I8Eg):
 * https://stackoverflow.com/questions/55632550/exoplayer-not-playing-videos-from-raw-folder-in-kitkat
 * https://github.com/google/ExoPlayer/issues/6589#issuecomment-549864783
 * https://stackoverflow.com/questions/40284772/exoplayer-2-playlist-listener
+* https://stackoverflow.com/questions/40555405/how-to-pause-exoplayer-2-playback-and-resume-playercontrol-was-removed
 
 ## Updates
 
