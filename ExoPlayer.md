@@ -95,6 +95,10 @@ I think, for the reasons stated [above](#problems-with-androids-built-in-mediapl
 
 Android has other in-built classes: `SoundPool`, `AudioTrack`. For comparison: see [here](https://stackoverflow.com/questions/13527134/audiotrack-soundpool-or-mediaplayer-which-should-i-use).
 
+More notes:
+
+* https://stackoverflow.com/questions/14782579/waiting-for-soundpool-to-load-before-moving-on-with-application
+
 ### Use Service?
 
 Sample code:
