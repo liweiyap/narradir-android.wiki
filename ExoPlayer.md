@@ -128,7 +128,7 @@ Advantages of `MediaPlayer`:
 
 Advantages of `MediaPlayer`:
 
-* Requires less code than `ExoPlayer`. This is the opposite of `PlayIntroductionActivity`. It is `MediaPlayer` that simplifies `CharacterSelectionActivity` (which itself is already rather clean IMO ;) ) but `ExoPlayer` that simplifies `PlayIntroductionActivity`. Thus, the risk of over-engineering is higher. I think per-device variation won't be a huge problem (if it's a problem at all).
+* Requires less code than `ExoPlayer`. This is the opposite of `PlayIntroductionActivity`. It is `MediaPlayer` that simplifies `CharacterSelectionActivity` (which itself is already rather clean IMO 😉) but `ExoPlayer` that simplifies `PlayIntroductionActivity`. Thus, the risk of over-engineering is higher. I think per-device variation won't be a huge problem (if it's a problem at all).
 
 Advantages of `ExoPlayer`:
 
