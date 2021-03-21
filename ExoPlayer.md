@@ -88,7 +88,7 @@ I also notice that this problem doesn't occur 100% of the time if, rather than u
 
 One strategy could be to play exclusively background noises rather than music altogether, and the files containing these background noises should be small (so that we can loop) and also already contain noticeable gaps so that if they do get interrupted by the speech files, at least the interruptions won't be that noticeable.
 
-I think, for the reasons stated above, we should also definitely replace `MediaPlayer` with `ExoPlayer`.
+I think, for the reasons stated [above](#problems-with-androids-built-in-mediaplayer), we should also definitely replace `MediaPlayer` with `ExoPlayer`.
 
 ## Other alternatives
 
