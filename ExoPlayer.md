@@ -109,6 +109,8 @@ Sample code:
 
 I finally resolved the issue by playing (looping) the background noise in a `SoundPool`. The segments of the introduction script must continue to be played via a `MediaPlayer` or an `ExoPlayer` to take advantage of `OnCompletionListener` or `onPositionDiscontinuity()` respectively. Note that this means we definitely cannot have background music, only background noises that we can loop; these background noises should be short (try to keep them <1 Mb).
 
+Note: Even so, it still does not work on _all_ background sounds (see [here](https://github.com/liweiyap/narradir-android/wiki/Background-music#update-final-sounds)) but at least it's a significant improvement from before.
+
 ### Final thoughts
 
 I'm thinking about using `ExoPlayer` in `PlayIntroductionActivity` but keeping `MediaPlayer` in `CharacterSelectionActivity`.
