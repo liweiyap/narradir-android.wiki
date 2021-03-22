@@ -135,3 +135,5 @@ After taking into consideration our [conclusions](https://github.com/liweiyap/na
 * Fireplace _[(SoundBible)](https://soundbible.com/2178-Crackling-Fireplace.html)_:  Attribution 3.0, from Daniel Simion
 
 The [Creative Commons Attribution 3.0 License](https://html5up.net/license#:~:text=All%20of%20the%20site%20templates,Change%20them%20however%20you%20like) means that I can use a given file for personal stuff as well as for commercial stuff, and even change it however I like, but I need to give the owner credit.
+
+Note: It seems that the 32-bit emulator still has problems with the Rain and Rainforest sounds. I'm prepared to let this issue be (and not fix it).
