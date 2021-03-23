@@ -36,3 +36,17 @@ java.lang.NoClassDefFoundError: com/liweiyap/narradir/R$styleable
 
 1. Toggle issue panel (exclamation mark at top right corner of preview) and select `Clear cache`.
 2. If this doesn't solve the issue, delete and reclone repo.
+
+## Can't find service: package''
+
+```
+Installation did not succeed.
+The application could not be installed.
+
+List of apks:
+[0] '/Users/leewayleaf/Documents/Repositories/narradir-android/app/build/outputs/apk/debug/app-debug.apk'
+Installation failed due to: ''cmd package install-create -r -t --user current --full --dont-kill -S 24118986' returns error 'Unknown failure: cmd: Can't find service: package''
+```
+
+1. Follow the instructions [here](https://stackoverflow.com/questions/57256664/how-to-fix-cmd-package-install-create-r-t-s-1699739-returns-error-unknown). If cold boot does not work, just delete and reinstall the emulator.
+2. To make sure that there is only one instance of the emulator running, I find it helpful to _not_ run the emulator in a tool window within Android Studio but as a "separate" window itself (i.e. the checkbox in Preferences > Tools > Emulator should be unchecked).
