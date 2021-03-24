@@ -2,6 +2,7 @@
 
 ## Background sound selection layout
 
+* [Cards](https://www.flaticon.com/free-icon/playing-cards_1413585?term=playing%20cards&page=1&position=58&page=1&position=58&related_id=1413585&origin=style), made by <a href="https://www.freepik.com" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>
 * [Cricket](https://www.flaticon.com/free-icon/cricket_616896?term=crickets&related_id=616896), made by <a href="https://www.freepik.com" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>
 * [Fireplace](https://www.flaticon.com/free-icon/fireplace_1320817?term=fireplace&page=1&position=20&page=1&position=20&related_id=1320817&origin=search), made by <a href="https://www.freepik.com" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>
 * [Rain](https://www.flaticon.com/free-icon/rain_3026256?term=rain&page=1&position=46&page=1&position=46&related_id=3026256&origin=search), made by <a href="https://www.freepik.com" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>
