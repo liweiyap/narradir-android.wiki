@@ -179,7 +179,7 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 | `secrethitlerintrosegment2small.mp3`       | `Fascist and Hitler. <break time=\"0.2s\"/> Close your eyes.`                  | Evil   |
 | `secrethitlerintrosegment3small.mp3`       | `Everyone. Wake up.`                                                           | Nil    |
 | `secrethitlerintrosegment0large.mp3`       | `Everyone. Close your eyes, and extend your hand into a fist in front of you.` | Nil    |
-| `secrethitlerintrosegment1small.mp3`       | `Fascists. Except Hitler. <break time=\"0.2s\"/> Wake up, and look for other Fascists.` | Fascists |
-| `secrethitlerintrosegment2small.mp3`       | `Hitler. <break time=\"0.2s\"/>Stick out your thumb, so that the Fascists can see who you are.` | Fascists |
-| `secrethitlerintrosegment3small.mp3`       | `Hitler. <break time=\"0.2s\"/>Put your thumb away. <break time=\"0.6s\"/>Fascists. Close your eyes.` | Fascists |
-| `secrethitlerintrosegment4small.mp3`       | `Everyone. Wake up.`                                                           | Nil    |
+| `secrethitlerintrosegment1large.mp3`       | `Fascists. Except Hitler. <break time=\"0.2s\"/> Wake up, and look for other Fascists.` | Fascists |
+| `secrethitlerintrosegment2large.mp3`       | `Hitler. <break time=\"0.2s\"/>Stick out your thumb, so that the Fascists can see who you are.` | Fascists |
+| `secrethitlerintrosegment3large.mp3`       | `Hitler. <break time=\"0.2s\"/>Put your thumb away. <break time=\"0.6s\"/>Fascists. Close your eyes.` | Fascists |
+| `secrethitlerintrosegment4large.mp3`       | `Everyone. Wake up.`                                                           | Nil    |
