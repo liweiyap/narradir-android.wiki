@@ -6,7 +6,7 @@
 
 * https://stackoverflow.com/questions/17702053/where-is-android-studio-building-my-apk-file
 * https://stackoverflow.com/a/32264355/12367873
-* [Debug keystore path: /Users/<username>/.android/debug.keystore](https://medium.com/@shivammcu/where-is-find-the-path-of-the-keystore-file-for-the-android-apk-building-6299b9219b46)
+* [Debug keystore path: /Users/\<username\>/.android/debug.keystore](https://medium.com/@shivammcu/where-is-find-the-path-of-the-keystore-file-for-the-android-apk-building-6299b9219b46)
 
 ## Tablets
 
