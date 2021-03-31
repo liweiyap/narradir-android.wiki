@@ -5,6 +5,7 @@
 * [Autosizing `TextView`s](https://developer.android.com/guide/topics/ui/look-and-feel/autosizing-textview)
 * Justifying `TextView`s using `android:justificationMode="inter_word"`
 * [Adaptive icons](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive)
+* Energy profiler in [Profiler](https://developer.android.com/studio/profile/android-profiler)
 
 ## Level 29 (Android 10 Q)
 
