@@ -1,5 +1,7 @@
 # Releasing App
 
+* [Step-by-step guide](https://themanifest.com/mobile-apps/how-publish-app-google-play-step-step-guide)
+
 ## Building Release APK
 
 * https://stackoverflow.com/questions/17702053/where-is-android-studio-building-my-apk-file
