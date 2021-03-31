@@ -8,3 +8,4 @@
 ## Tablets
 
 * https://stackoverflow.com/questions/30081110/how-can-i-create-a-project-for-phones-and-tablets-in-android-studio
+* https://developer.android.com/guide/practices/screens_support#screen-independence
