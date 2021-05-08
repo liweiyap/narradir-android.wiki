@@ -135,3 +135,9 @@ Advantages of `MediaPlayer`:
 Advantages of `ExoPlayer`:
 
 * Nothing other than the sake of consistency. If we are going to use `ExoPlayer` in `PlayIntroductionActivity`, then it would be nice to also use `ExoPlayer` in `CharacterSelectionActivity`.
+
+#### Singleton?
+
+I've decided not to use a Singleton because Java classes have no destructor; instead classes are garbage-collected. But I wanna know exactly if and when my resources are freed.
+
+* https://stackoverflow.com/a/7831999
