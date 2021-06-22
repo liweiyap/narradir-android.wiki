@@ -1,4 +1,4 @@
-# Application vs Singleton
+# Retrieving `ApplicationContext`: Application vs Singleton
 
 ## Disadvantage of Application
 
