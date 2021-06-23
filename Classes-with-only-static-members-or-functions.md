@@ -1,4 +1,4 @@
-# Static classes
+# Classes with only static members or functions
 
 * https://softwareengineering.stackexchange.com/a/369192
 
