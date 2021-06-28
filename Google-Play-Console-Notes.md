@@ -7,3 +7,7 @@
 3. Check the box.
 
 _Note: To prevent developers from opting-in and out only to get other’s data without playing fair by sharing theirs, Google makes the data available for the entire month whenever you opt-in. [(Source)](https://phiture.com/asostack/new-play-console-features-at-google-i-o-2019-custom-peer-groups-new-rating-custom-store-listing-c6267c733ec5/)_
+
+## No. of installs and updates per version of app
+
+Left hand side > Production > Select version under the heading "Release dashboard" > Scroll all the way down.
