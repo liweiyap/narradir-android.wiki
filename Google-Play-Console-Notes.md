@@ -14,4 +14,4 @@ Left hand side > Production > Select version under the heading "Release dashboar
 
 ## Uninstalls after install
 
-See [above](#no-of-installs-and-updates-per-version-of-app)
+See [above](#no-of-installs-and-updates-per-version-of-app).
