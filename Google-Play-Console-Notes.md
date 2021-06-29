@@ -11,3 +11,7 @@ _Note: To prevent developers from opting-in and out only to get other’s data w
 ## No. of installs and updates per version of app
 
 Left hand side > Production > Select version under the heading "Release dashboard" > Scroll all the way down.
+
+## Uninstalls after install
+
+See [above](#no-of-installs-and-updates-per-version-of-app)
