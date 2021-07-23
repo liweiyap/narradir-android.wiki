@@ -12,3 +12,7 @@
 | Ethnocentric | ![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/sampletext-Ethnocentric.png) | `~/Library/ Fonts` | Einbettung ist nicht beschränkt. | No embedding restrictions. | Ray Larabie |
 
 <a id="1">[1]</a> The _Quotes Caps_ font does not come automatically built in with macOS Catalina, but it is available for download. [(Source)](https://support.apple.com/en-gb/HT210192#download)
+
+## Best font finder ever
+
+* https://www.whatfontis.com/
