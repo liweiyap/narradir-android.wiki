@@ -15,3 +15,7 @@ Left hand side > Production > Select version under the heading "Release dashboar
 ## Uninstalls after install
 
 See [above](#no-of-installs-and-updates-per-version-of-app).
+
+## App signing key certificate & Upload key certificate
+
+See instructions [here](https://support.google.com/googleplay/android-developer/answer/9842756#create&zippy=), especially the sections called "Create an upload key and update keystores" and "Lost or compromised upload key?"
