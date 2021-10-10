@@ -2,7 +2,7 @@
 
 ## Level 26 (Android 8.0 Oreo)
 
-* [Autosizing `TextView`s](https://developer.android.com/guide/topics/ui/look-and-feel/autosizing-textview) (use [app:autoSizeTextType](https://developer.android.com/guide/topics/ui/look-and-feel/autosizing-textview#using-support-library) from support library instead)
+* [Autosizing `TextView`s](https://developer.android.com/guide/topics/ui/look-and-feel/autosizing-textview) (use [`app:autoSizeTextType`](https://developer.android.com/guide/topics/ui/look-and-feel/autosizing-textview#using-support-library) from support library instead)
 * Justifying `TextView`s using `android:justificationMode="inter_word"`
 * [Adaptive icons](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive)
 * Energy profiler in [Profiler](https://developer.android.com/studio/profile/android-profiler)
