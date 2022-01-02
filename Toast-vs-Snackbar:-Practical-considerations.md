@@ -5,3 +5,4 @@
 * `Snackbar` offers more flexibility than `Toast`:
   * We can adjust the vertical position (in both the XY-plane and in the Z-axis) of a `Snackbar`.
   * `Snackbar` can be dismissed early by a swipe.
+  * It seems that if we tap and hold on a `Snackbar`, then we will delay its dismissal? 👍
