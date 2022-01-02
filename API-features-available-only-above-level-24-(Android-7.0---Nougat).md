@@ -10,3 +10,11 @@
 ## Level 29 (Android 10 Q)
 
 * [`ID_NULL`](https://developer.android.com/reference/android/content/res/Resources#ID_NULL)
+
+## Android distribution chart
+
+### [Nov 2021](https://www.androidpolice.com/googles-latest-android-version-distribution-numbers-show-11-in-dead-heat-with-10/)
+
+![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/android-distribution-chart-2021-11.png)
+
+_(To download, open Android Studio > 'Create New Project' Wizard > choose any Activity > Help me choose minimum SDK.)_
