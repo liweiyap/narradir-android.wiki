@@ -11,9 +11,9 @@
 
 * [`ID_NULL`](https://developer.android.com/reference/android/content/res/Resources#ID_NULL)
 
-## Android distribution chart
+# Android distribution chart
 
-### [Nov 2021](https://www.androidpolice.com/googles-latest-android-version-distribution-numbers-show-11-in-dead-heat-with-10/)
+## [Nov 2021](https://www.androidpolice.com/googles-latest-android-version-distribution-numbers-show-11-in-dead-heat-with-10/)
 
 ![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/android-distribution-chart-2021-11.png)
 
