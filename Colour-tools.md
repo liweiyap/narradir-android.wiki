@@ -3,3 +3,5 @@
 * [Get RGB from image](https://imagecolorpicker.com/)
 * [Convert RGB to Hex](https://www.rapidtables.com/convert/color/rgb-to-hex.html)
 * [Convert Hex to RGB](https://www.rapidtables.com/convert/color/hex-to-rgb.html)
+* [Get name of RGB](https://www.color-blindness.com/color-name-hue/)
+* [Colour swatch](https://material.io/design/color/the-color-system.html#tools-for-picking-colors)
