@@ -4,4 +4,4 @@
 * `Toast` takes in a `Context` parameter (which should be an Application `Context` rather than an Activity `Context`), whereas `Snackbar` does not, as it takes in only a `View` parameter. This makes `Context` memory leaks impossible from a `Snackbar`.
 * `Snackbar` offers more flexibility than `Toast`:
   * We can adjust the vertical position (in both the XY-plane and in the Z-axis) of a `Snackbar`.
-  * `Snackbar` can be dismissed.
+  * `Snackbar` can be dismissed early by a swipe.
