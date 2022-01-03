@@ -126,13 +126,13 @@ The fact that distribution of royalty-free music/sound effects is largely illega
 
 After taking into consideration our [conclusions](https://github.com/liweiyap/narradir-android/wiki/ExoPlayer#breakthrough) with `ExoPlayer`, below are the sounds we intend to use for our app:
 
-* Cards _(YouTube Audio Library)_
-* Wolves _[(SoundBible)](https://soundbible.com/277-Medium-Pack-Of-Wolves-Howling.html)_: Public Domain, from fws.gov
-* Crickets _[(SoundBible)](https://soundbible.com/295-Summer-Crickets-Chirping.html)_: Personal Use Only, from Unknown
-* Rain _[(SoundBible)](https://soundbible.com/2065-Rain-Inside-House.html)_: Attribution 3.0, from Mark DiAngelo
-* Rainforest _[(SoundBible)](https://soundbible.com/1818-Rainforest-Ambience.html)_: Public Domain, from glorysunz
-* Rainstorm _[(SoundBible)](https://soundbible.com/907-Distant-Thunder.html)_:  Attribution 3.0, from Mike Koenig
-* Fireplace _[(SoundBible)](https://soundbible.com/2178-Crackling-Fireplace.html)_:  Attribution 3.0, from Daniel Simion
+* Cards _(YouTube Audio Library)_; trimmed to 10 s
+* Wolves _[(SoundBible)](https://soundbible.com/277-Medium-Pack-Of-Wolves-Howling.html)_: Public Domain, from fws.gov; trimmed to 8 s
+* Crickets _[(SoundBible)](https://soundbible.com/295-Summer-Crickets-Chirping.html)_: Personal Use Only, from Unknown; trimmed to 10 s
+* Rain _[(SoundBible)](https://soundbible.com/2065-Rain-Inside-House.html)_: Attribution 3.0, from Mark DiAngelo; trimmed to 19 s
+* Rainforest _[(SoundBible)](https://soundbible.com/1818-Rainforest-Ambience.html)_: Public Domain, from glorysunz; trimmed to 18 s
+* Rainstorm _[(SoundBible)](https://soundbible.com/907-Distant-Thunder.html)_:  Attribution 3.0, from Mike Koenig; trimmed to 16 s
+* Fireplace _[(SoundBible)](https://soundbible.com/2178-Crackling-Fireplace.html)_:  Attribution 3.0, from Daniel Simion; trimmed to 13 s
 
 The [Creative Commons Attribution 3.0 License](https://html5up.net/license#:~:text=All%20of%20the%20site%20templates,Change%20them%20however%20you%20like) means that I can use a given file for personal stuff as well as for commercial stuff, and even change it however I like, but I need to give the owner credit.
 
