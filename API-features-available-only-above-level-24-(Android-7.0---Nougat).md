@@ -9,7 +9,7 @@
 
 ## Level 29 (Android 10 Q)
 
-* [`ID_NULL`](https://developer.android.com/reference/android/content/res/Resources#ID_NULL)
+* [`ID_NULL`](https://developer.android.com/reference/android/content/res/Resources#ID_NULL) (use `ResourcesCompat.ID_NULL` instead)
 
 # Android distribution chart
 
