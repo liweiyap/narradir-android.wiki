@@ -9,6 +9,8 @@
 
 # Default values
 
+## Light mode
+
 * `colorPrimary`: #6200EE; `colorOnPrimary`: #FFFFFF
 * `colorSecondary`: #03DAC6; `colorOnSecondary`: #000000
 * `colorSurface`: #FFFFFF; `colorOnSurface`: #000000
