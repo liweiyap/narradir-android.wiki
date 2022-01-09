@@ -6,3 +6,11 @@
 * [Get name of RGB](https://www.color-blindness.com/color-name-hue/)
 * [Colour swatch](https://material.io/design/color/the-color-system.html#tools-for-picking-colors)
 * [Calculate contrast ratio](https://webaim.org/resources/contrastchecker/)
+
+# Default values
+
+* `colorPrimary`: #6200EE; `colorOnPrimary`: #FFFFFF
+* `colorSecondary`: #03DAC6; `colorOnSecondary`: #000000
+* `colorSurface`: #FFFFFF; `colorOnSurface`: #000000
+
+For more default values, see: https://material.io/blog/android-material-theme-color
