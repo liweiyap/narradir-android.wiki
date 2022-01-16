@@ -50,3 +50,16 @@ Installation failed due to: ''cmd package install-create -r -t --user current --
 
 1. Follow the instructions [here](https://stackoverflow.com/questions/57256664/how-to-fix-cmd-package-install-create-r-t-s-1699739-returns-error-unknown). If cold boot does not work, just delete and reinstall the emulator.
 2. To make sure that there is only one instance of the emulator running, I find it helpful to _not_ run the emulator in a tool window within Android Studio but as a "separate" window itself (i.e. the checkbox in Preferences > Tools > Emulator should be unchecked).
+
+## Can't write resource [META-INF/MANIFEST.MF] (Duplicate zip entry [app/build/intermediates/app_classes/release/classes.jar:META-INF/MANIFEST.MF])
+
+* Linked to this error (which occurs for all 4 ABIs):
+```
+Unable to extract native debug metadata from /Users/liweiyap/Documents/Repositories/narradir-android/app/build/intermediates/merged_native_libs/release/out/lib/armeabi-v7a/libsupportjni.so because unable to locate the objcopy executable for the armeabi-v7a ABI.
+```
+
+I followed the instructions [here](https://gist.github.com/paulpv/4439012) and [here](http://web.archive.org/web/20160206204259/http://www.dancartoon.com/2012/01/14/fixing-proguard-warning-cant-write-resource-meta-infmanifest-mf/), but I wasn't sure how to link the AndroidManifest file with `custom_rules.xml`.
+
+In the end, I just deleted and recloned the entire repo.
+
+Interestingly, this occurred only on my old device (Android 7), and not on my new one (Android 11).
