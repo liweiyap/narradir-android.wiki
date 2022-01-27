@@ -3,6 +3,7 @@
 * [Get RGB from image](https://imagecolorpicker.com/)
 * [Convert RGB to Hex](https://www.rapidtables.com/convert/color/rgb-to-hex.html)
 * [Convert Hex to RGB](https://www.rapidtables.com/convert/color/hex-to-rgb.html)
+* [Convert RGBA to RGB](https://borderleft.com/toolbox/rgba/)
 * [Get name of RGB](https://www.color-blindness.com/color-name-hue/)
 * [Colour swatch](https://material.io/design/color/the-color-system.html#tools-for-picking-colors)
 * [Material Accessibility Colour Tool](https://material.io/resources/color/#!/?view.left=0&view.right=0)
