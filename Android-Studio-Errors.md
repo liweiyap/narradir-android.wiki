@@ -63,3 +63,8 @@ I followed the instructions [here](https://gist.github.com/paulpv/4439012) and [
 In the end, I just deleted and recloned the entire repo.
 
 Interestingly, this occurred only on my old device (Android 7), and not on my new one (Android 11).
+
+## Emulator skin not showing
+
+1. View > Tool Windows > Emulator
+2. Preferences > Tools > Emulator > check the box for "Launch in a tool window"
