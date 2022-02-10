@@ -68,3 +68,8 @@ Interestingly, this occurred only on my old device (Android 7), and not on my ne
 
 1. View > Tool Windows > Emulator
 2. Preferences > Tools > Emulator > check the box for "Launch in a tool window"
+
+## Including emulator skin / device frame in screenshot
+
+* https://developer.android.com/studio/debug/am-screenshot
+* https://developer.android.com/distribute/marketing-tools/device-art-generator (Needs Pixel 4A or Pixel 5)
