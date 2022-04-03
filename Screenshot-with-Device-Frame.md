@@ -1,3 +1,3 @@
 # Taking a screenshot with a device frame
 
-* https://developer.android.com/distribute/marketing-tools/device-art-generator
+* [Device Art Generator](https://developer.android.com/distribute/marketing-tools/device-art-generator)
