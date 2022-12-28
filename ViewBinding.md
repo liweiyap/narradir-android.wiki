@@ -9,6 +9,6 @@ mBinding.characterSelectionLayoutNavBarWrapper.characterSelectionLayoutGameSwitc
 mBinding.characterSelectionLayoutNavBarWrapper.characterSelectionLayoutGameSwitcherButton.addOnClickObserver(this::navigateToSecretHitlerCharacterSelectionFragment);
 ```
 
-where previously, `mBinding.characterSelectionLayoutNavBarWrapper.characterSelectionLayoutGameSwitcherButton` was just `gameSwitcherButton`.
+where previously, `mBinding.characterSelectionLayoutNavBarWrapper.characterSelectionLayoutGameSwitcherButton` was just `gameSwitcherButton`. The additional `.characterSelectionLayoutNavBarWrapper` exists due to the use of `<include />` tags in the XML layout files.
 
 Hence, in my opinion, any migration to ViewBinding should be low-priority. As mentioned at the start, `findViewById()` has always worked well for me, and there's really little value in fixing something that ain't broke.
