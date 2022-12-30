@@ -151,7 +151,8 @@ What if we use the Google Cloud synthesizers to pre-record an audio file with th
 
 | Title of audio file                        | Text                                                                         | Image  |
 | ------------------------------------------ | ---------------------------------------------------------------------------- | ------ |
-| `introsegment0.mp3`                        | `Everyone. Close your eyes, and extend your hand into a fist in front of you.` | Nil    |
+| `introsegment0nomerlin.mp3`                | `Everyone. Close your eyes.`                                                   | Nil    |
+| `introsegment0withmerlin.mp3`              | `Everyone. Close your eyes, and extend your hand into a fist in front of you.` | Nil    |
 | `introsegment1nooberon.mp3`                | `Agents of Evil. Wake up, and look for other agents of Evil.`                  | Evil   |
 | `introsegment1withoberon.mp3`              | `Agents of Evil. Except Oberon. Wake up, and look for other agents of Evil.`   | Evil   |
 | `introsegment2.mp3`                        | `Agents of Evil. Close your eyes.`                                             | Evil   |
