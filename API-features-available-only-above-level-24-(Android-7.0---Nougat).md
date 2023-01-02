@@ -14,6 +14,10 @@
 
 # Android distribution chart
 
+## Aug 2022
+
+![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/android-distribution-chart-2022-08.png)
+
 ## [Nov 2021](https://www.androidpolice.com/googles-latest-android-version-distribution-numbers-show-11-in-dead-heat-with-10/)
 
 ![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/android-distribution-chart-2021-11.png)
