@@ -33,7 +33,7 @@ From [Google I/O 2017](https://www.youtube.com/watch?v=jAZn-J1I8Eg):
 ### First attempt
 
 I have something like this:
-```
+```java
 final Iterator<Integer> iter = introSegmentArrayList.iterator();
 ConcatenatingMediaSource introPlaylist = new ConcatenatingMediaSource();
 RawResourceDataSource rawResourceDataSource = new RawResourceDataSource(this);
