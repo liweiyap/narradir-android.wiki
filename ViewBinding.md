@@ -4,7 +4,7 @@
 
 Nonetheless, I decided to gave it a try and I found out that the code actually looked uglier than before, e.g.:
 
-```
+```java
 mBinding.characterSelectionLayoutNavBarWrapper.characterSelectionLayoutGameSwitcherButton.setText(getString(R.string.game_switcher_button_secrethitler));
 mBinding.characterSelectionLayoutNavBarWrapper.characterSelectionLayoutGameSwitcherButton.addOnClickObserver(this::navigateToSecretHitlerCharacterSelectionFragment);
 ```
