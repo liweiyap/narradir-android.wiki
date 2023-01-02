@@ -7,4 +7,9 @@
 * [Issue](https://github.com/square/leakcanary/issues/762)
 * [Fix](https://gist.github.com/jankovd/a210460b814c04d500eb12025902d60d)
 
-## 
+## `AnimationHandler.mAnimatorRequestors` _(Google)_
+
+* Observed on: Android 13.
+* `AnimationHandler` is a singleton holding an activity `ViewRootImpl` requestor after the activity has been destroyed.
+* [Issue](https://github.com/square/leakcanary/issues/2438)
+* [Issue Tracker](https://issuetracker.google.com/issues/258534826)
