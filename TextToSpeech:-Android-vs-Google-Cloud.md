@@ -4,7 +4,7 @@
 
 ### Simple example of how to use Android Studio's built-in [`TextToSpeech`](https://developer.android.com/reference/android/speech/tts/TextToSpeech)
 
-```
+```java
 private TextToSpeech tts;
 
 /* ... */
@@ -25,7 +25,7 @@ tts = new TextToSpeech(this, new TextToSpeech.OnInitListener() {
 
 #### Switching the gender
 
-```
+```java
 Set<String> features = new HashSet<>();
 features.add("male");
 Voice voice = new Voice("en-us-x-sfg#male_2-local", new Locale("en","US"), 400, 200, true, features);
@@ -34,7 +34,7 @@ tts.setVoice(voice);
 
 #### Downloading more `TextToSpeech` data from Google
 
-```
+```java
 if (!isGoogleTTSInstalled()) {
     installGoogleTTS();
 } else {
@@ -45,7 +45,7 @@ createGoogleTTS();
 ```
 
 with the function definitions below:
-```
+```java
 private boolean isGoogleTTSInstalled() {
     Intent ttsIntent = new Intent();
     ttsIntent.setAction(TextToSpeech.Engine.ACTION_CHECK_TTS_DATA);
@@ -98,7 +98,7 @@ Whilst in the app we could get the phone to install Text-to-Speech data, this po
 
 #### Checking if a voice is actually available on the Android device
 
-```
+```java
 Set<Voice> availableVoices = textToSpeechSystem.getVoices();
 List<Locale> availableLocales = Arrays.asList(Locale.getAvailableLocales());
 
