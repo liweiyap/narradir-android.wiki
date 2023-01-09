@@ -40,3 +40,8 @@ See the following resources as well:
 * https://developer.android.com/guide/app-bundle/configure-base#handling_language_changes _(App bundle)_
 * https://developer.android.com/guide/playcore/feature-delivery/on-demand#lang_resources _(App bundle)_
 * https://developer.android.com/guide/topics/resources/app-languages
+
+This should probably be low-priority, because we would be doubling resources (texts, narration audio, character images) for all locales, but only the German ones stand to benefit.
+* We could improve upon the images by making the character names part of the XML instead of the images. But I seem to recall having to stretch some of the character names manually with Gimp in the past to ensure that everything looks nice. Hence, it is not so straightforward, i.e. extensive testing is required. The updated _One Night Ultimate Werewolf_ app makes use of an extremely small font size.
+* The creators of the _One Night Ultimate Werewolf_ app were aware of the duplication of resources that serves only selected locales and attempted to circumvent this by creating a duplicate app altogether.
+* Without creating a duplicate app for German, I feel that the costs would outweigh the benefits, as we stand to lose out on the lightweightness of the app, which at this very moment is significant (in comparison to similar apps out there).
