@@ -8,7 +8,7 @@
 * Energy profiler in [Profiler](https://developer.android.com/studio/profile/android-profiler)
 * A lot of convenience functions in the [Color](https://developer.android.com/reference/android/graphics/Color.html#color-instances) class
 * [Year.now.getValue()](https://developer.android.com/reference/java/time/Year), ported directly from Java 1.8 as an improvement over [Calendar](https://stackoverflow.com/a/46566610/12367873)
-  * [Do I have to update copyright year annually?](https://www.reddit.com/r/Entrepreneur/comments/7n5igv/comment/drzlk85/?utm_source=share&utm_medium=web2x&context=3) It would be harder to automate the update of the copyright year (range) in the GitHub README than in the app.
+  * [Do I have to update copyright year annually?](https://www.reddit.com/r/Entrepreneur/comments/7n5igv/comment/drzlk85/?utm_source=share&utm_medium=web2x&context=3) Better from a UX perspective? But it would be harder to automate the update of the copyright year (range) in the GitHub README than in the app.
 
 ## Level 29 (Android 10 Q)
 
