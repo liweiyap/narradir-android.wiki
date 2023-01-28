@@ -1,6 +1,6 @@
-# API features available only above level 24
+# API features available only above API 24
 
-## Level 26 (Android 8.0 Oreo)
+## API 26 (Android 8.0 Oreo)
 
 * [Autosizing `TextView`s](https://developer.android.com/guide/topics/ui/look-and-feel/autosizing-textview) (use [`app:autoSizeTextType`](https://developer.android.com/guide/topics/ui/look-and-feel/autosizing-textview#using-support-library) from support library instead)
 * Justifying `TextView`s using `android:justificationMode="inter_word"`
@@ -10,9 +10,14 @@
 * [Year.now.getValue()](https://developer.android.com/reference/java/time/Year), ported directly from Java 1.8 as an improvement over [Calendar](https://stackoverflow.com/a/46566610/12367873)
   * [Do I have to update copyright year annually?](https://www.reddit.com/r/Entrepreneur/comments/7n5igv/comment/drzlk85/?utm_source=share&utm_medium=web2x&context=3) Better from a UX perspective? But it would be harder to automate the update of the copyright year (range) in the GitHub README than in the app.
 
-## Level 29 (Android 10 Q)
+## API 29 (Android 10 Q)
 
 * [`ID_NULL`](https://developer.android.com/reference/android/content/res/Resources#ID_NULL) (use `ResourcesCompat.ID_NULL` instead)
+
+# `minSdkVersion` of dependencies
+
+Your app’s `minSdkVersion` must be at least as high as your dependencies’ `minSdkVersion`! _[(Source)](https://medium.com/androiddevelopers/picking-your-compilesdkversion-minsdkversion-targetsdkversion-a098a0341ebd)_
+* Material: [API 14 (Android 4.0 Ice Cream Sandwich)](https://github.com/material-components/material-components-android/blob/master/build.gradle)
 
 # Android distribution chart
 
