@@ -17,7 +17,12 @@
 # `minSdkVersion` of dependencies
 
 Your app’s `minSdkVersion` must be at least as high as your dependencies’ `minSdkVersion`! _[(Source)](https://medium.com/androiddevelopers/picking-your-compilesdkversion-minsdkversion-targetsdkversion-a098a0341ebd)_
+
+As of Jan 2023:
 * Material: [API 14 (Android 4.0 Ice Cream Sandwich)](https://github.com/material-components/material-components-android/blob/master/build.gradle)
+* ExoPlayer: [API 16 (Android 4.1 Jelly Bean)](https://github.com/google/ExoPlayer/blob/release-v2/constants.gradle)
+* Open Source Software Licenses: [not applicable](https://github.com/google/play-services-plugins/blob/master/oss-licenses-plugin/build.gradle)
+* LeakCanary: [API 14 (Android 4.0 Ice Cream Sandwich)](https://github.com/square/leakcanary/blob/main/build.gradle)
 
 # Android distribution chart
 
