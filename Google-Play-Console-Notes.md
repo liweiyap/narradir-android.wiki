@@ -19,3 +19,14 @@ See [above](#no-of-installs-and-updates-per-version-of-app).
 ## App signing key certificate & Upload key certificate
 
 See instructions [here](https://support.google.com/googleplay/android-developer/answer/9842756#create&zippy=), especially the sections called **Create an upload key and update keystores** and **Lost or compromised upload key?**
+
+## App Content - Ads
+
+See [here](https://support.google.com/googleplay/android-developer/answer/9859455?visit_id=638150023738029343-2744699836&rd=1#ads):
+
+You should answer "no" to having ads for purposes of the "Contains ads" label if you only cross-promote your other apps in the following ways:
+* The app displays a More Apps* section in the main menu leading a user to your other apps
+* The More Apps* option does not interfere with gameplay
+* The More Apps* option does not confuse the user by embedding itself within the gameplay
+
+*Other acceptable substitutions for More Apps include _More Games_, _More to Explore_, _Full Version_, _More_, _About Us_, or your Developer Icon.
