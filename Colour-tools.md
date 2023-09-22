@@ -8,6 +8,7 @@
 * [Colour swatch](https://material.io/design/color/the-color-system.html#tools-for-picking-colors)
 * [Material Accessibility Colour Tool](https://material.io/resources/color/#!/?view.left=0&view.right=0)
 * [Calculate contrast ratio](https://webaim.org/resources/contrastchecker/)
+* [Convert Hex to Alpha](https://gist.github.com/lopspower/03fb1cc0ac9f32ef38f4)
 
 # Default values
 
