@@ -18,6 +18,11 @@
 
 Your app’s `minSdkVersion` must be at least as high as your dependencies’ `minSdkVersion`! _[(Source)](https://medium.com/androiddevelopers/picking-your-compilesdkversion-minsdkversion-targetsdkversion-a098a0341ebd)_
 
+As of Aug 2024:
+* Material: [API 21 (Android 5.0 Lollipop)](https://github.com/material-components/material-components-android/blob/master/build.gradle)
+* Media3: [API 19 (Android 4.4 KitKat)](https://github.com/androidx/media/blob/release/constants.gradle)
+* LeakCanary: [API 14 (Android 4.0 Ice Cream Sandwich)](https://github.com/square/leakcanary/blob/main/build.gradle)
+
 As of Jan 2023:
 * Material: [API 14 (Android 4.0 Ice Cream Sandwich)](https://github.com/material-components/material-components-android/blob/master/build.gradle)
 * ExoPlayer: [API 16 (Android 4.1 Jelly Bean)](https://github.com/google/ExoPlayer/blob/release-v2/constants.gradle)
