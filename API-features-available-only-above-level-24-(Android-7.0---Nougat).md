@@ -31,6 +31,10 @@ As of Jan 2023:
 
 # Android distribution chart
 
+## Aug 2024
+
+![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/android-distribution-chart-2024-08.png)
+
 ## Aug 2022
 
 ![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/android-distribution-chart-2022-08.png)
