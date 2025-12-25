@@ -18,6 +18,11 @@
 
 Your app’s `minSdkVersion` must be at least as high as your dependencies’ `minSdkVersion`! _[(Source)](https://medium.com/androiddevelopers/picking-your-compilesdkversion-minsdkversion-targetsdkversion-a098a0341ebd)_
 
+As of Dec 2025:
+* Material: [API 23 (Android 6 Marshmallow)](https://github.com/material-components/material-components-android/blob/master/build.gradle)
+* Media3: [API 23 (Android 6 Marshmallow)](https://github.com/androidx/media/blob/release/constants.gradle)
+* LeakCanary: [API 14 (Android 4.0 Ice Cream Sandwich)](https://github.com/square/leakcanary/blob/main/gradle/libs.versions.toml)
+
 As of Aug 2024:
 * Material: [API 21 (Android 5.0 Lollipop)](https://github.com/material-components/material-components-android/blob/master/build.gradle)
 * Media3: [API 19 (Android 4.4 KitKat)](https://github.com/androidx/media/blob/release/constants.gradle)
@@ -30,6 +35,10 @@ As of Jan 2023:
 * LeakCanary: [API 14 (Android 4.0 Ice Cream Sandwich)](https://github.com/square/leakcanary/blob/main/build.gradle)
 
 # Android distribution chart
+
+## Dec 2025
+
+![](https://github.com/liweiyap/narradir-android/blob/main/assets-github/android-distribution-chart-2025-12.png)
 
 ## Aug 2024
 
