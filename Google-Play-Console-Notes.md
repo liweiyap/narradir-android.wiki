@@ -30,3 +30,9 @@ You should answer "no" to having ads for purposes of the "Contains ads" label if
 * The More Apps* option does not confuse the user by embedding itself within the gameplay
 
 *Other acceptable substitutions for More Apps include _More Games_, _More to Explore_, _Full Version_, _More_, _About Us_, or your Developer Icon.
+
+## Total Store Listing Acquisitions
+
+As of late 2025, it has become significantly more difficult to navigate to/locate this metric.
+
+Left hand side > Listing Conversion Analysis > All traffic sources
