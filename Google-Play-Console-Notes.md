@@ -36,3 +36,7 @@ You should answer "no" to having ads for purposes of the "Contains ads" label if
 As of late 2025, it has become significantly more difficult to navigate to/locate this metric.
 
 Left hand side > Grow Users > Store Performance > Listing Conversion Analysis > Configure by acquisitions, view by store listing, export report
+
+## Target age
+
+Left hand side > Monitor and improve > Policy and programmes > App content > Target audience and content
