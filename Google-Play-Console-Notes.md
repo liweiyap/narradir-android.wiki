@@ -40,3 +40,13 @@ Left hand side > Grow Users > Store Performance > Listing Conversion Analysis > 
 ## Target age
 
 Left hand side > Monitor and improve > Policy and programmes > App content > Target audience and content
+
+## Age signals
+
+Go to https://google.com<YOUR_DEVELOPER_ID>/app/<YOUR_APP_ID>/age-signals
+
+On 181126, entered minimal age as 13. Can change again in 1 year.
+
+I set only 1 minimal age.
+* A 0 to 12 year old will return `ageLower = 0` and `ageUpper = 12`.
+* A 13+ year old will return `ageLower = 13`.
