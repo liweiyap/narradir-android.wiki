@@ -43,7 +43,7 @@ Left hand side > Monitor and improve > Policy and programmes > App content > Tar
 
 ## Age signals
 
-Go to https://google.com<YOUR_DEVELOPER_ID>/app/<YOUR_APP_ID>/age-signals
+Go to https://play.google.com/console/u/1/developers/<YOUR_DEVELOPER_ID>/app/<YOUR_APP_ID>/age-signals
 
 On 181126, entered minimal age as 13. Can change again in 1 year.
 
